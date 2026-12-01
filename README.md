@@ -109,3 +109,13 @@ $\color{#96c1ad}\text{.ㅤㅤ˚ㅤ ㅤ𑄝𓈒}$ㅤㅤㅤ<a href="https://github
 <p align="center">
 <img width="200" height="35" alt="image" src="https://files.catbox.moe/fewsm2.gif" />
 </p>
+
+<p align="center">
+<img width="600" alt="image" src="https://files.catbox.moe/5flmae.png" />
+</p>
+
+<div align="center">
+  
+  $\color{#96c1ad}\text{SALUTE TO THE HALLMARK HEADQUARTERS.}$
+
+</div>
