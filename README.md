@@ -133,7 +133,7 @@ $\color{#96c1ad}\text{.ㅤㅤ˚ㅤ ㅤ𑄝𓈒}$ㅤㅤㅤ<a href="https://github
 
 <div align="center">
   
-  $\color{#96c1ad}\text{SALUTE TO THE HALLMARK HEADQUARTERS. they gotta keep the art stuff bruh}$
+  $\color{#61368f}\text{SALUTE TO THE HALLMARK HEADQUARTERS. they gotta keep the art stuff bruh}$
 
 </div>
 
