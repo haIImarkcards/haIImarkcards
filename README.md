@@ -101,6 +101,11 @@ $\color{#96c1ad}\text{.ㅤㅤ˚ㅤ ㅤ𑄝𓈒}$ㅤㅤㅤ<a href="https://github
 </p>
   $\color{#fac6da}\text{AWWW look at the bahbeh Newbie... awwww... so moeful... awwwww}$
 
+<p align="center">
+<img width="379" height="429" alt="image" src="https://github.com/user-attachments/assets/d42a7a3b-b62e-4459-9be4-88126e696b7b" />
+</p>
+  $\color{#96c1ad}\text{he's so fat and ungly i lobe him}$
+
 </details></td>
     </tr>
   </table>
