@@ -83,7 +83,7 @@ $\color{#96c1ad}\text{.ㅤㅤ˚ㅤ ㅤ𑄝𓈒}$ㅤㅤㅤ<a href="https://github
       <td align="center"><details>
   <summary>  <img src="https://i.postimg.cc/SNT6pbVZ/1442243121722298499-(1).png" width="30" alt="hallmark"></summary>
 
-<a href="https://github.com/pt-hall-of-media">𝗽𝗍-ჩ𝛐ო</a> $\color{#96c1ad}\text{ㅤ✚ㅤ}$ <a href="https://github.com/piddlesjet">𝗽𝗍-𝗽ıᑯᑯℓ𝗲ꜱ𝗷𝗲𝗍</a> $\color{#fac6da}\text{ㅤ✚ㅤ}$ <a href="https://github.com/THE-TEMPIST">𝗽𝗍-𝗍ჩ𝗲 𝗍𝗲ო𝗽ıꜱ𝗍</a> $\color{#96c1ad}\text{ㅤ✚ㅤ}$ <a href="https://github.com/Knox-Event">𝗽𝗍-𝗸ղ𝛐᥊ׁׅ 𝗲𝘃𝗲ղ𝗍</a> $\color{#fac6da}\text{ㅤ✚ㅤ}$ <a href="https://github.com/Ponytowns-rewards">𝗽𝗍-𝗋𝗲ω</a>
+<a href="https://github.com/pt-hall-of-media">𝗽𝗍-ჩ𝛐ო</a> $\color{#96c1ad}\text{ㅤ✚ㅤ}$ <a href="https://github.com/piddlesjet">𝗽𝗍-𝗽ıᑯᑯℓ𝗲ꜱ𝗷𝗲𝗍</a> $\color{#fac6da}\text{ㅤ✚ㅤ}$ <a href="https://github.com/THE-TEMPIST">𝗽𝗍-𝗍ჩ𝗲 𝗍𝗲ო𝗽ıꜱ𝗍</a> $\color{#96c1ad}\text{ㅤ✚ㅤ}$ <a href="https://github.com/Knox-Event">𝗽𝗍-𝗸ղ𝛐᥊ׁׅ 𝗲𝘃𝗲ղ𝗍</a> $\color{#fac6da}\text{ㅤ✚ㅤ}$ <a href="https://github.com/Ponytowns-rewards">𝗽𝗍-𝗋𝗲ω</a> $\color{#96c1ad}\text{ㅤ✚ㅤ}$ <a href="https://github.com/herebyguilty-pt">ჩ𝗲𝗋𝗲b͜ყ𝗴υֹׅıℓ𝗍ყ-𝗽𝗍</a>
 
 <a href="https://github.com/piddlesjet"><img src="https://i.postimg.cc/X78w2z5D/pj-button.jpg" width="~" alt="buttonlinkie"> 
 <br clear="right" /></a>
