@@ -32,7 +32,7 @@ $\color{#96c1ad}\text{⊹ㅤㅤㅤㅤㅤ𐂯ㅤㅤㅤㅤㅤ𝗍ჩ⍺𝗍 ⍺�
 </p>
 
 <p align="center">
-  <img src="https://i.postimg.cc/ZqfpcZVZ/div.gif" alt="div" width="500" height="10">
+  <img src="https://files.catbox.moe/oo170o.gif" alt="div" width="500" height="5">
 </p>
 
 <div align="center">
@@ -51,7 +51,7 @@ $\color{#fac6da}\text{⑅ㅤㅤㅤ𓏫ㅤㅤㅤოყㅤㅤㅤㅤㅤ𓂃   ⑅ �
 </p>
 
 <p align="center">
-  <img src="https://i.postimg.cc/ZqfpcZVZ/div.gif" alt="div" width="500" height="10">
+  <img src="https://files.catbox.moe/oo170o.gif" alt="div" width="500" height="5">
 </p>
 
 
