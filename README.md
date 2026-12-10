@@ -32,7 +32,7 @@ $\color{#96c1ad}\text{⊹ㅤㅤㅤㅤㅤ𐂯ㅤㅤㅤㅤㅤ𝗍ჩ⍺𝗍 ⍺�
 </p>
 
 <p align="center">
-  <img src="https://i.postimg.cc/FsyCcYP2/tumblr-219f5ca34fe5f5ea2ae856643e18299b-0ba99e3a-540-(1).gif" alt="div" width="500" height="10">
+  <img src="https://i.postimg.cc/ZqfpcZVZ/div.gif" alt="div" width="500" height="10">
 </p>
 
 <div align="center">
