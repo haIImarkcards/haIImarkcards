@@ -59,7 +59,7 @@ $\color{#fac6da}\text{⑅ㅤㅤㅤ𓏫ㅤㅤㅤოყㅤㅤㅤㅤㅤ𓂃   ⑅ �
 
 $\color{#96c1ad}\text{ᣟ݂༷ᣟㅤ♡֯ ׂׅׅㅤㅤㅤ𓏼ㅤㅤㅤ⍺𝗋𝗲 ω𝗲 𝛐υֹׅ𝗍 𝛐ƒ ꜱ𝗍𝛐𝗰𝗸 ?ㅤㅤㅤ𓈒ㅤㅤㅤ。}$
 
-<a href="https://en.pronouns.page/@SluggishPuck">𝗽𝗋ղꜱ.𝗽⍺𝗴𝗲</a>ㅤㅤㅤ<img src="https://i.postimg.cc/SNT6pbVZ/1442243121722298499-(1).png" width="30" alt="hallmark">ㅤㅤㅤ<a href="https://fluffle.cc/haiimarkcards">.𝗰𝗰</a>ㅤㅤㅤ<img src="https://i.postimg.cc/dQzbJg1x/hallmark-kisser-blushes-(1).png" width="25" alt="american greetings">ㅤㅤㅤ<a href="https://guns.lol/hallmarkcards">𝗴υֹׅղꜱ.ℓ𝛐ℓ</a>ㅤㅤㅤ<img src="https://i.postimg.cc/bJGBd6X1/smilebox-filtered.png" width="30" alt="smilebox">ㅤㅤㅤ<a href="https://newbuckyaoi.straw.page/">ꜱ𝗍𝗋⍺ω𝗽⍺𝗴𝗲</a>
+<a href="https://pronouns.cc/@screworangeslugs">𝗽𝗋ղꜱ</a>ㅤㅤㅤ<img src="https://i.postimg.cc/SNT6pbVZ/1442243121722298499-(1).png" width="30" alt="hallmark">ㅤㅤㅤ<a href="https://fluffle.cc/haiimarkcards">.𝗰𝗰</a>ㅤㅤㅤ<img src="https://i.postimg.cc/dQzbJg1x/hallmark-kisser-blushes-(1).png" width="25" alt="american greetings">ㅤㅤㅤ<a href="https://guns.lol/hallmarkcards">𝗴υֹׅղꜱ.ℓ𝛐ℓ</a>ㅤㅤㅤ<img src="https://i.postimg.cc/bJGBd6X1/smilebox-filtered.png" width="30" alt="smilebox">ㅤㅤㅤ<a href="https://newbuckyaoi.straw.page/">ꜱ𝗍𝗋⍺ω𝗽⍺𝗴𝗲</a>
 
 </div>
 
