@@ -1,3 +1,9 @@
+<p align="center">
+i might retheme my interest in h&y is lowkflying away aye bruh😭😭😭😭😭😭
+
+<img width="350" alt="Untitled79_20261221173043 (1)" src="https://github.com/user-attachments/assets/f9afda0e-aff8-42b1-b2f6-daa6d03034ef" />
+
+
 <!--
 
 boo.
@@ -13,7 +19,6 @@ yo dont take anything from heere... ok
 WHOEVER THIS IS. PLEASE ADD ME I WANT TO BE FRIENDS WITH YOU SO BAD. PLEASE. I WRECKED MY LAYOUT FOR YOU. ADD ME NOW. IF YOU DONT ADD ME RIGHT NOW I ***WILL*** FIND YOU AND MAKE YOU WISH YOU NEVER KNEW HOOPS&YOYO. MARK MY WORDS. I WILL FIND YOU 🐷 // hoops! (hay)
 
 </div>
--->
 
 <div align="center">
 
@@ -141,4 +146,4 @@ $\color{#96c1ad}\text{.ㅤㅤ˚ㅤ ㅤ𑄝𓈒}$ㅤㅤㅤ<a href="https://github
   $\color{#61368f}\text{SALUTE TO THE HALLMARK HEADQUARTERS. they gotta keep the art stuff bruh}$
 
 </div>
-
+-->
