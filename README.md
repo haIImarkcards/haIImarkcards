@@ -1,5 +1,5 @@
 <p align="center">
-i might retheme my interest in h&y is lowkflying away aye bruh😭😭😭😭😭😭
+i might retheme my interest in h&y is lowkflying away aye bruh😭😭😭😭😭😭 there goes my 2 year old hyperfixation
 
 <img width="350" alt="Untitled79_20261221173043 (1)" src="https://github.com/user-attachments/assets/f9afda0e-aff8-42b1-b2f6-daa6d03034ef" />
 
