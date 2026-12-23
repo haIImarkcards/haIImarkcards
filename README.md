@@ -1,8 +1,10 @@
 <p align="center">
-i might retheme my interest in h&y is lowkflying away aye bruh😭😭😭😭😭😭 there goes my 2 year old hyperfixation
+while i retheme this github account, /please/ visit my links!
 
-<img width="350" alt="Untitled79_20261221173043 (1)" src="https://github.com/user-attachments/assets/f9afda0e-aff8-42b1-b2f6-daa6d03034ef" />
+<img width="480" height="360" alt="Pigeon Please GIF by Mo Willems Workshop" src="https://github.com/user-attachments/assets/cb1c4765-95ed-48fe-a64e-b6825a38f585" />
 
+<p align="center">
+<a href="https://fluffle.cc/haiimarkcards">main fluffle.cc</a> , <a href="https://pronouns.cc/@screworangeslugs">pronouns.cc</a> , <a href="https://newbuckyaoi.straw.page/">strawpage</a> , <a href="https://hallrnarkcards.atabook.org/">新book</a> , <a href="https://guns.lol/hallmarkcards">gunslol</a> , <a href="https://piddles.net/">piddlesnet</a></p>
 
 <!--
 
