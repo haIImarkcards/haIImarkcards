@@ -1,10 +1,10 @@
-<p align="center">
-while i retheme this github account, /please/ visit my links!
+<div align="center">
+<p>while i retheme this github account, /please/ visit my links!</p>
 
 <img width="480" height="360" alt="Pigeon Please GIF by Mo Willems Workshop" src="https://github.com/user-attachments/assets/cb1c4765-95ed-48fe-a64e-b6825a38f585" />
 
-<p align="center">
-<a href="https://fluffle.cc/haiimarkcards">main fluffle.cc</a> , <a href="https://pronouns.cc/@screworangeslugs">pronouns.cc</a> , <a href="https://newbuckyaoi.straw.page/">strawpage</a> , <a href="https://hallrnarkcards.atabook.org/">新book</a> , <a href="https://guns.lol/hallmarkcards">gunslol</a> , <a href="https://piddles.net/">piddlesnet</a></p>
+<div align="center">
+<p><a href="https://fluffle.cc/haiimarkcards">main fluffle.cc</a> , <a href="https://pronouns.cc/@screworangeslugs">pronouns.cc</a> , <a href="https://newbuckyaoi.straw.page/">strawpage</a> , <a href="https://hallrnarkcards.atabook.org/">新book</a> , <a href="https://guns.lol/hallmarkcards">gunslol</a> , <a href="https://piddles.net/">piddlesnet</a></p>
 
 <!--
 
