@@ -110,6 +110,7 @@ $\color{#96c1ad}\text{.ㅤㅤ˚ㅤ ㅤ𑄝𓈒}$ㅤㅤㅤ<a href="https://github
   </table>
 </div>
 
+<!--
 <p align="center">
 <img width="200" height="35" alt="image" src="https://files.catbox.moe/fewsm2.gif" />
 </p>
